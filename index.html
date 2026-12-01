@@ -348,7 +348,7 @@ h1,h2,h3,p{margin:0}
 /* 滚到哪块，哪块依次浮现（JS 给元素加 rv、--i 是同组里的顺序） */
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease) calc(var(--i,0) * 90ms),transform .8s var(--ease) calc(var(--i,0) * 90ms),border-color .3s}
 .js .rv.in{opacity:1;transform:none}
-/* 四块接力：一块块出来，连线依次画出，之后轮流点亮 */
+/* 四块分工：一块块出来，连线依次画出，之后轮流点亮 */
 .js .relay .rl{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease) calc(var(--i,0) * 220ms),transform .7s var(--ease) calc(var(--i,0) * 220ms)}
 .js .relay.in .rl{opacity:1;transform:none}
 .js .relay .rl::after{transform:scaleX(0);transform-origin:left center;transition:transform .7s var(--ease) calc(var(--i,0) * 220ms + .35s)}
@@ -437,8 +437,8 @@ h1,h2,h3,p{margin:0}
   <div class="wrap">
     <div class="hero-copy">
       <span class="pill">出海素材自动生产 Agent</span>
-      <h1 class="serif"><span>一句话下单，</span><span>素材自己跑到交付</span></h1>
-      <p class="sub">出海 A、出海 B 两类共 34 种做法，装在一个 Agent 里。找爆款、出片、审核、交付，它自己跑完。</p>
+      <h1 class="serif"><span>一句话下单，</span><span>从出片到交付全自动</span></h1>
+      <p class="sub">出海 A、出海 B 总共 34 种做法。找爆款、出片、审核、交付，全部自动跑完。</p>
       <div class="ctas">
         <a class="btn light" href="#a">看出海 A</a>
         <a class="btn dark" href="#b">看出海 B</a>
@@ -472,14 +472,14 @@ h1,h2,h3,p{margin:0}
     <div class="sec-head">
       <div>
         <span class="pill">认识 Selva Agent</span>
-        <h2 class="serif"><span class="nb">一条流水线，</span><span class="nb">把一句需求变成成片</span></h2>
+        <h2 class="serif"><span class="nb">一句需求进去，</span><span class="nb">成片出来</span></h2>
       </div>
-      <p class="aside">装在电脑上的素材生产 Agent，Mac、Windows 都能装。读需求、拆单、调度、备料、生成、审核、混剪、结案、上传全自动，人只在三处做决定。</p>
+      <p class="aside">装在 Mac 或 Windows 上。从接需求到拆单、出片、审核、混剪、上传，一条线跑完，你只需要做三次决定。</p>
     </div>
     <div class="about-card">
       <div class="values">
         <div><b class="serif">01</b><h3 class="serif">省人</h3><p>每批走同一套流程。调度每分钟巡一轮，夜里、app 关着也照跑。</p></div>
-        <div><b class="serif">02</b><h3 class="serif">更准更值</h3><p>照 TikTok 上跑出量的爆款结构生成，节奏、卖点对齐原片。</p></div>
+        <div><b class="serif">02</b><h3 class="serif">更准更值</h3><p>照 TikTok 上跑得好的爆款来生成，节奏和卖点跟着原片走。</p></div>
         <div><b class="serif">03</b><h3 class="serif">人只做三次决定</h3><p>下单时点头，卡住时拍板，收尾确认交付和上传。</p></div>
       </div>
       <div class="pipe">
@@ -498,7 +498,7 @@ h1,h2,h3,p{margin:0}
         </div>
       </div>
     </div>
-    <div class="parts-head"><b>它怎么干活</b><span>四块接力，一张单从对话一路走到交付</span></div>
+    <div class="parts-head"><b>它怎么干活</b><span>四块分工，从对话到交付</span></div>
     <div class="relay">
       <div class="rl">
         <span class="rl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
@@ -1071,7 +1071,7 @@ h1,h2,h3,p{margin:0}
     <div class="sec-head">
       <div>
         <span class="pill">可溯源</span>
-        <h2 class="serif">每条成片，都查得到来路</h2>
+        <h2 class="serif">每条成片都能查到怎么来的</h2>
       </div>
       <p class="aside">怎么审的、调了哪个模型、用了哪几段、执行对话怎么判的，每一步都留着记录，在批次页点开就能查。</p>
     </div>
@@ -1226,7 +1226,7 @@ h1,h2,h3,p{margin:0}
     rvEls.forEach(el => io.observe(el));
   }
 
-  // 四块接力：滚到时一块块出来、连线画出，之后轮流点亮
+  // 四块分工：滚到时一块块出来、连线画出，之后轮流点亮
   document.querySelectorAll('.relay').forEach(relay => {
     const nodes = [...relay.querySelectorAll('.rl')];
     nodes.forEach((n, k) => n.style.setProperty('--i', k));
